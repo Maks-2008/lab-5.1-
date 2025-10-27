@@ -1,0 +1,4 @@
+﻿  UnitTest2.cpp
+C:\Users\LOQ\Desktop\А-П\lab 5.1\UnitTest2\UnitTest2.cpp(30,1): warning C4723: potential divide by 0
+     Creating library C:\Users\LOQ\Desktop\А-П\lab 5.1\x64\Debug\UnitTest2.lib and object C:\Users\LOQ\Desktop\А-П\lab 5.1\x64\Debug\UnitTest2.exp
+  UnitTest2.vcxproj -> C:\Users\LOQ\Desktop\А-П\lab 5.1\x64\Debug\UnitTest2.dll
